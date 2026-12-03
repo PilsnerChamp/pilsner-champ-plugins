@@ -1,0 +1,14 @@
+{
+  "name": "pilsner-champ-plugins",
+  "owner": {
+    "name": "PilsnerChamp"
+  },
+  "description": "Claude Code plugins by PilsnerChamp.",
+  "plugins": [
+    {
+      "name": "bro",
+      "source": "./plugins/bro",
+      "description": "Unslop mode answers in a plain, clear, no-bs way. It makes Claude sound like a person explaining something to a colleague, not like a system producing a report."
+    }
+  ]
+}
