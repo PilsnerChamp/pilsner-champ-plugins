@@ -8,7 +8,7 @@
     {
       "name": "bro",
       "source": "./plugins/bro",
-      "description": "Unslop mode answers in a plain, clear, no-bs way. It makes Claude sound like a person explaining something to a colleague, not like a system producing a report."
+      "description": "Makes Claude sound like a person explaining something to a colleague, not like a system producing a report. Adds one-word prompt shortcuts, such as bro for a two or three sentence answer."
     }
   ]
 }
